@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+    <head> 
+        <title>Tela Home</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link rel="stylesheet" href="../../Projeto/static/css/template2.css">
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-SgOJa3DmI69IUzQ2PVdRZhwQ+dy64/BUtbMJw1MZ8t5HZApcHrRKUc4W0kG879m7" crossorigin="anonymous">
+    </head>
+    <body class="cor_fundo_body">
+        <div class="container-fluid">
+            <!-- Cabeçalho da página -->
+            <header class="row">
+                <div class="col-12 col-sm-12 col-md-12 col-lg-12 text-center d-flex justify-content-around align-items-center cor_fundo_header header-demma">
+                    <img src="../../Projeto/static/img/Brasao-Vacaria.png" alt="Brasão de Vacaria" class=" img-fluid" width="50px" height="50px">
+                    <label class="fs-1 text-light fw-bold p-3">DEMMA CHAT</label>
+                    <div class="dropdown">
+                      <button class="botao-conta dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                        <img src="../../Projeto/static/img/homem.png" alt="foto perfil" class="rounded-circle img-fluid " width="50px" height="10px">
+                      </button>
+                      <ul class="dropdown-menu rounded-3">
+                        <li><a class="dropdown-item rounded-2" href="#"><i class="fa-solid fa-pen"></i> Alterar Foto</a></li>
+                        <li><a class="dropdown-item bg bg-danger fw-bold rounded-2" href="../../Controle_Acesso/template/login.html"><i class="fa-solid fa-arrow-right-from-bracket"></i> Sair</a></li>
+                      </ul>
+                    </div>
+                </div>
+            </header>
+            <!-- Lateral de conversas-->
+            <div class="row"> 
+                <div> 
+                    <!-- Sidebar para mobile-->
+                    <button class="botao-sidebar-mobile mt-3 menu ativo" type="button" data-bs-toggle="offcanvas" data-bs-target="#sidebarDemmachat" aria-controls="sidebarDemmachat">
+                            <i class="fa-solid fa-bars"></i>
+                            SideBar
+                        </button>
+                    <div class="offcanvas offcanvas-start text-bg-dark" tabindex="-1" id="sidebarDemmachat" aria-labelledby="sidebarDemmachatLabel">  
+                      <div class="offcanvas-header">
+                        <h5 class="offcanvas-title" id="sidebarDemmachatLabel">DEMMACHAT</h5>
+                        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Fechar"></button>
+                      </div>
+
+                      <div class="offcanvas-body">
+                        <ul class="list-unstyled">
+                          <li class="mb-2">
+                            <a href="#" class="d-flex align-items-center gap-2 text-white text-decoration-none">
+                              <i class="fa-solid fa-pencil"></i>
+                              <span>Novo chat</span>
+                            </a>
+                          </li>
+                          <li class="mb-2">
+                            <a href="#" class="d-flex align-items-center gap-2 text-white text-decoration-none">
+                              <i class="fa-solid fa-magnifying-glass"></i>
+                              <span>Buscar em chats</span>
+                            </a>
+                          </li>
+                          <li class="mb-2">
+                            <a href="#" class="d-flex align-items-center gap-2 text-white text-decoration-none">
+                              <i class="fa-solid fa-image"></i>
+                              <span>Galeria</span>
+                            </a>
+                          </li>
+                        </ul>
+                    
+                        <hr>
+
+                        <p>Aqui entra a lista de chats dinâmica...</p>
+                    
+                      </div>
+                    </div> <!-- /offcanvas -->
+                    <!-- Sidebar para desktop -->
+                    <div class="bg-dark text-white p-3 side-bar-chat menu side-bar-chat ativa" id="sidebar">
+                        <div class="justify-content-between mb-3">
+                            <button type="button" id="toggleSidebarBtn" class="botao-livro-aberto menu"><i class="fa-3x fa-solid fa-book-open"></i></button>
+                        </div>
+                        <div>
+                            <ul class="list-unstyled">
+                                <li class="mb-2">
+                                    <a href="#" class="text-white text-decoration-none">
+                                    <i class="fa-2x fa-solid fa-pencil"></i>
+                                    <span>Novo chat</span>
+                                    </a>
+                                </li>
+                                <li class="mb-2">
+                                    <a href="#" class="text-white text-decoration-none">
+                                        <i class="fa-2x fa-solid fa-magnifying-glass"></i>
+                                        <span>Buscar em chats</span>
+                                    </a>
+                                </li>
+                                <li class="mb-2">
+                                    <a href="#" class=" text-white text-decoration-none">
+                                    <i class="fa-2x fa-solid fa-image"></i>
+                                    <span>Galeria</span>
+                                    </a>
+                                </li>
+                            </ul>
+                            <hr>
+                            <div class="conteudo" id="conteudo" style="min-width: 100%;"></div>
+                          </div>
+                    </div>    
+                </div> <!-- /offcanvas -->
+                 <!-- TODO o conteúdo da área principal (chat, form etc.) deve estar aqui dentro -->
+                
+            <div class="row d-flex flex-column align-items-center justify-content-center" style="min-height: 70vh;">
+                <div class="col-12 col-sm-10 col-md-8 col-lg-6">
+                    <form class="d-flex flex-column justify-content-center align-items-center gap-3">
+                        <div>
+                            <Label class="text-center text-dark fw-bold fs-4">Olá, servidor(a)! Sou o DEMMA CHAT. Posso ajudar com: </Label>
+                            <!-- <button type="button" class=" botao-seta rounded-5 botao-next-chat"><i class="fa-solid fa-3x fa-arrow-right"></i></button>-->
+                        </div>
+                        <div class="d-flex flex-column gap-2">
+                          <ul>
+                            <li>Emissão de licenças ambientais</li>
+                            <li>Emissão de autos de infração</li>
+                            <li>Dúvidas sobre legislação ambiental</li>
+                            <li>Orientações sobre procedimentos internos</li>
+                            <li>Informações sobre políticas ambientais municipais</li>    
+                          </ul>
+                          
+                        </div>  
+
+
+                        <div class="area-input input-group rounded-5 shadow-lg "> 
+                            <div class="input-chat d-flex align-self-end">
+                                <textarea type="text" class="rounded-3 input-chat" placeholder="Digite sua mensagem" aria-label="Digite sua mensagem"></textarea>
+                            </div>
+                            <div class="input-group d-flex justify-content-between align-items-center">
+                                <label for="arquivo" class="rotulo-anexar text-light"><i class="fa-solid fa-paperclip"></i> Anexar arquivos </label>
+                                <input type="file" class="botao-anexar" name="arquivo" id="arquivo" accept="image/*, .pdf, .docx, .txt" multiple>
+                                <button type="submit" class="botao-enviar-chat"><i class="fa-2x fa-solid fa-circle-arrow-up"></i></button> 
+                            </div>     
+                        </div>
+                        
+                    </form>
+
+                    <footer class="text-center fst-italic text-secondary">
+                        <p> Uso restrito a servidores públicos. Ações serão registradas.</p> 
+                    </footer> 
+            </div>          
+        </div>
+        <script src="https://kit.fontawesome.com/cc8e4b5f64.js" crossorigin="anonymous"></script>
+        <script src="../../Projeto/static/js/Script2.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script> 
+    </body>
+</html>
